@@ -96,8 +96,6 @@ or Bayesian methods, unknown initial conditions, and real data.
 `sir_pinn.py` contains the model, training, baselines and metrics; `run_experiments.py` produces
 all figures and tables.
 
-## Author and acknowledgement
+## Author 
 
-Abdullahi Sani Atiku, MSc AI & ML, University of Birmingham. This project was developed with
-the assistance of Claude (Anthropic) for code generation and experiment design; I reviewed and
-am responsible for the content.
+Abdullahi Sani Atiku, MSc AI & ML, University of Birmingham. 
